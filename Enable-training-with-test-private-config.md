@@ -1,5 +1,3 @@
-# Enable training with test private config
-
 Switch to branch `private-config` and follow the instructions below:
 
 ## Add environment variables
